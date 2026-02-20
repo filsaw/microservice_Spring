@@ -1,0 +1,28 @@
+# Compiled class files
+*.class
+
+# Maven build directories
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+*.env
+
+# Spring Boot
+spring-boot-devtools.properties

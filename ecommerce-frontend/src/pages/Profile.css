@@ -1,0 +1,136 @@
+.profile-page {
+  padding: 30px 0 60px;
+}
+
+.profile-page h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 24px;
+}
+
+.profile-card {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profile-avatar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.avatar-info h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--gray-900);
+  margin-bottom: 4px;
+}
+
+.avatar-info .badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Profile Details */
+.profile-details {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.info-icon {
+  font-size: 20px;
+  color: var(--primary);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.info-label {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--gray-400);
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.info-value {
+  display: block;
+  font-size: 15px;
+  color: var(--gray-800);
+  font-weight: 500;
+}
+
+/* Form */
+.profile-form .form-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.profile-form .form-group label svg {
+  color: var(--gray-400);
+  font-size: 14px;
+}
+
+.form-row-profile {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .profile-card {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-row-profile {
+    grid-template-columns: 1fr;
+  }
+}
